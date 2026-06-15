@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffd84d">
+  <title>奶蛙乐园 · 今日宜发呆</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="nav-wrap">
+    <nav>
+      <a class="brand" href="#home"><span class="mini-frog">●ᴗ●</span><b>奶蛙乐园</b></a>
+      <button class="menu-btn" aria-label="打开菜单">☰</button>
+      <div class="nav-links">
+        <a href="#about">档案</a><a href="#stories">故事</a><a href="#gallery">画廊</a>
+        <a href="#quiz">测试</a><a href="#play">互动</a><a href="#letters">来信</a><a href="#thanks">鸣谢</a>
+      </div>
+      <a class="nav-pill" href="#play">投喂奶蛙</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span> MILK FROG WONDERLAND · 2026</div>
+        <h1>欢迎来到<br><em>奶蛙乐园</em></h1>
+        <p>这里收留每一只发呆、思考、大笑，以及暂时不想努力的奶蛙。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#play">和奶蛙玩一下</a>
+          <button class="btn ghost" id="quoteBtn">换一句蛙语 ↗</button>
+        </div>
+        <div class="quote-card">
+          <span>今日蛙语 / TODAY'S CROAK</span>
+          <strong id="dailyQuote">先发一会儿呆，答案可能会自己走过来。</strong>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="sun-disc"></div>
+        <div class="hero-sticker sticker-one">罕见！</div>
+        <div class="hero-sticker sticker-two">发呆中<br><b>87%</b></div>
+        <img src="frog-peace.jpg" alt="比耶的奶蛙">
+        <div class="ticker"><span>呱 · 哈哈哈 · 今天也很柔软 · 呱 · 哈哈哈 · 今天也很柔软 · </span></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span>01 / INTERNET ARCHIVE</span>
+        <h2>奶蛙究竟<br>是什么蛙？</h2>
+        <p>严肃回答：它不是蛙。更严肃回答：有时候，它可以是任何东西。</p>
+      </div>
+      <div class="archive-grid">
+        <article class="big-card reveal">
+          <div class="card-label">身份档案 · ID CARD</div>
+          <h3>黄色、圆润、绿眼睛，<br>一种擅长引发快乐的互联网形态。</h3>
+          <p>奶蛙是网友对“奶龙”形象进行再理解与二创后产生的昵称。奶龙本体是由深圳第七印象文化传媒有限公司设计的黄色外星恐龙角色；当它蹲下、发呆或被 AI 重新塑形时，网友发现：这很像一只蛙。于是，奶蛙诞生了。</p>
+          <div class="fact-row"><b>常见栖息地</b><span>聊天框、评论区、表情包收藏夹</span></div>
+          <div class="fact-row"><b>主要技能</b><span>大笑、发呆、思考、突然变形</span></div>
+          <div class="fact-row"><b>精神状态</b><span>稳定地不太稳定</span></div>
+        </article>
+        <article class="photo-card reveal"><img src="frog-thinking.jpg" alt="思考中的奶蛙"><span>珍贵影像：奶蛙第一次试图理解周一</span></article>
+      </div>
+      <div class="forms-strip reveal">
+        <button class="form-chip active" data-form="frog">奶蛙</button>
+        <button class="form-chip" data-form="worm">奶虫</button>
+        <button class="form-chip" data-form="cat">奶猫</button>
+        <button class="form-chip" data-form="poop">奶屎</button>
+        <div id="formDescription">基础形态。圆，黄，拥有一种不急着回答的从容。</div>
+      </div>
+    </section>
+
+    <section id="stories" class="section warm">
+      <div class="section-head horizontal reveal"><div><span>02 / LITTLE STORIES</span><h2>奶蛙小事记</h2></div><p>它没有拯救世界。<br>它只是让今天稍微好笑了一点。</p></div>
+      <div class="story-grid" id="storyGrid">
+        <article class="story reveal"><span>01</span><h3>奶蛙与消失的周一</h3><p>奶蛙认真盯着日历十分钟，成功把周一看成了周二。大家都说这是伟大的魔法。</p><button class="heart">♡ 收藏</button></article>
+        <article class="story featured reveal"><span>02</span><h3>一场只有哈哈哈的交响乐</h3><p>奶蛙站上指挥台，什么也没指挥。台下先有人笑了，随后整座城市都开始笑。</p><button class="heart">♡ 收藏</button></article>
+        <article class="story reveal"><span>03</span><h3>奶虫的短途旅行</h3><p>奶虫从桌子左边爬到右边，用时一下午。它说旅途很远，但风景值得。</p><button class="heart">♡ 收藏</button></article>
+      </div>
+      <details class="submit-story reveal"><summary>＋ 推荐一个新故事</summary><form id="storyForm"><input required name="title" placeholder="故事标题"><input required name="name" placeholder="你的昵称"><textarea required name="content" placeholder="很久很久以前……"></textarea><button class="btn primary">投递故事</button></form></details>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-head horizontal reveal"><div><span>03 / FIELD NOTES</span><h2>珍稀形态图鉴</h2></div><p>点击照片放大观察。<br>请勿惊扰正在思考的奶蛙。</p></div>
+      <div class="gallery-track">
+        <figure class="reveal"><img src="frog-standing.jpg" alt="站立奶蛙"><figcaption><b>直立型</b><button class="like">♡ <span>24</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-silly.jpg" alt="搞怪奶蛙"><figcaption><b>开心型</b><button class="like">♡ <span>51</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-thinking.jpg" alt="沉思奶蛙"><figcaption><b>沉思型</b><button class="like">♡ <span>38</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-peace.jpg" alt="比耶奶蛙"><figcaption><b>友好型</b><button class="like">♡ <span>66</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-worm.jpg" alt="奶虫"><figcaption><b>奶虫型</b><button class="like">♡ <span>99</span></button></figcaption></figure>
+        <figure class="drawn-card reveal"><div class="milk-cat"><i></i><i></i><span>• ᴗ •</span></div><figcaption><b>奶猫型 · 推测</b><button class="like">♡ <span>17</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-meditate.jpg" alt="打坐奶蛙"><figcaption><b>静心型</b><button class="like">♡ <span>88</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-kiss.jpg" alt="亲亲奶蛙"><figcaption><b>亲亲型</b><button class="like">♡ <span>77</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-dance.jpg" alt="跳舞奶蛙"><figcaption><b>芭蕾型</b><button class="like">♡ <span>64</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-cute.jpg" alt="托脸奶蛙"><figcaption><b>卖萌型</b><button class="like">♡ <span>92</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-night.jpg" alt="夜晚奶蛙"><figcaption><b>深夜型</b><button class="like">♡ <span>45</span></button></figcaption></figure>
+        <figure class="reveal"><img src="frog-salmon.jpg" alt="三文鱼奶蛙"><figcaption><b>三文鱼型</b><button class="like">♡ <span>101</span></button></figcaption></figure>
+      </div>
+    </section>
+
+    <section id="quiz" class="section dark">
+      <div class="section-head horizontal reveal"><div><span>04 / FROG EXAM</span><h2>奶蛙等级测试</h2></div><p>五道题。没有压力。<br>答错也会获得奶蛙的尊重。</p></div>
+      <div class="quiz-shell reveal"><div id="quizProgress">问题 01 / 05</div><h3 id="quizQuestion"></h3><div id="quizOptions"></div><button id="nextQuestion" class="btn light">确认答案</button><div id="quizResult"></div></div>
+    </section>
+
+    <section id="play" class="section play">
+      <div class="section-head reveal"><span>05 / TOUCH THE FROG</span><h2>请轻轻点击奶蛙</h2><p>可能会笑。也可能会变成别的东西。</p></div>
+      <div class="playground reveal">
+        <div class="speech" id="speech">今天也要开心一点。</div>
+        <audio id="laughAudio" src="frog-laugh.mp4" loop preload="auto"></audio>
+        <div class="svg-frog" id="interactiveFrog" role="button" tabindex="0" aria-label="互动奶蛙">
+          <div class="ear e1"></div><div class="ear e2"></div>
+          <div class="eye left"><i></i></div><div class="eye right"><i></i></div>
+          <div class="mouth"></div><div class="belly"></div>
+        </div>
+        <div class="controls"><button id="laughBtn" class="btn primary">逗它笑</button><button id="feedBtn" class="btn ghost">喂一块小饼干</button><button id="transformBtn" class="btn ghost">随机变形</button></div>
+        <div class="happiness"><span>快乐值 <b id="feedCount">0</b> 次投喂</span><div><i id="happyBar"></i></div></div>
+      </div>
+    </section>
+
+    <section class="section meme">
+      <div class="section-head horizontal reveal"><div><span>06 / MEME FACTORY</span><h2>奶蛙表情包工厂</h2></div><p>给它一句话，<br>然后带走今天的情绪。</p></div>
+      <div class="meme-maker reveal">
+        <canvas id="memeCanvas" width="700" height="700"></canvas>
+        <div class="meme-tools"><label>选择形象<select id="memeImage"><option value="frog-thinking.jpg">沉思奶蛙</option><option value="frog-silly.jpg">开心奶蛙</option><option value="frog-worm.jpg">奶虫</option><option value="frog-kiss.jpg">亲亲奶蛙</option><option value="frog-night.jpg">深夜奶蛙</option><option value="frog-salmon.jpg">三文鱼奶蛙</option></select></label><label>输入对白<input id="memeText" maxlength="28" value="这件事容我蛙一下"></label><button id="makeMeme" class="btn primary">生成表情包</button><a id="downloadMeme" class="btn ghost" download="奶蛙表情包.png">保存图片</a></div>
+      </div>
+    </section>
+
+    <section id="letters" class="section letters">
+      <div class="section-head horizontal reveal"><div><span>07 / LETTERS</span><h2>写给奶蛙的信</h2></div><p>留言只保存在你的浏览器里。<br>这里是一块很小、很安静的墙。</p></div>
+      <form id="letterForm" class="letter-form reveal"><input required name="name" maxlength="12" placeholder="怎么称呼你"><textarea required name="content" maxlength="100" placeholder="奶蛙你好，今天……"></textarea><button class="btn primary">贴到墙上</button></form>
+      <div id="letterWall" class="letter-wall"></div>
+    </section>
+
+    <section id="thanks" class="section thanks">
+      <div class="thanks-photo reveal"><img src="frog-cuter.jpg" alt="感觉这次更可爱了"></div>
+      <div class="thanks-copy reveal">
+        <span>08 / SPECIAL THANKS</span>
+        <h2>特别鸣谢</h2>
+        <p>感谢共同观察、分享与守护奶蛙宇宙的朋友们。因为大家留下的每一张图片和每一个笑点，这座乐园才慢慢长成今天的样子。</p>
+        <div class="thanks-names">
+          <strong>奶龙皇小橙子</strong>
+          <strong>星星</strong>
+          <strong>黝黑</strong>
+          <strong>以及每一位奶蛙爱好者</strong>
+        </div>
+        <small>THANK YOU FOR MAKING THE INTERNET A SOFTER PLACE.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer><b class="green-title">奶蛙乐园</b><span>一个非官方的互联网二创小站 · 请开心游玩</span><a href="#home">回到顶部 ↑</a></footer>
+  <button class="assistant-frog" onclick="location.hash='home'" aria-label="回到顶部">●ᴗ●</button>
+  <div class="lightbox" id="lightbox"><button>×</button><img alt="放大的奶蛙图片"></div>
+  <script src="script.js"></script>
+</body>
+</html>
