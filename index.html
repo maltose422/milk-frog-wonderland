@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#ffd84d">
   <title>奶蛙乐园 · 今日宜发呆</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
   <div class="grain"></div>
@@ -17,7 +18,7 @@
         <a href="#about">档案</a><a href="#stories">故事</a><a href="#gallery">画廊</a>
         <a href="#quiz">测试</a><a href="#play">互动</a><a href="#letters">来信</a><a href="#thanks">鸣谢</a>
       </div>
-      <a class="nav-pill" href="#play">投喂奶蛙</a>
+      <a class="nav-pill" href="#gallery">上传奶龙</a>
     </nav>
   </header>
 
@@ -83,6 +84,10 @@
 
     <section id="gallery" class="section">
       <div class="section-head horizontal reveal"><div><span>03 / FIELD NOTES</span><h2>珍稀形态图鉴</h2></div><p>点击照片放大观察。<br>请勿惊扰正在思考的奶蛙。</p></div>
+      <div class="community-bar reveal">
+        <div><span class="live-dot"></span><b>公共奶龙图鉴</b><small id="communityStatus">正在连接奶蛙云端……</small></div>
+        <button class="btn primary" id="openUpload">＋ 投稿新形态</button>
+      </div>
       <div class="gallery-track">
         <figure class="reveal"><img src="frog-standing.jpg" alt="站立奶蛙"><figcaption><b>直立型</b><button class="like">♡ <span>24</span></button></figcaption></figure>
         <figure class="reveal"><img src="frog-silly.jpg" alt="搞怪奶蛙"><figcaption><b>开心型</b><button class="like">♡ <span>51</span></button></figcaption></figure>
@@ -97,6 +102,8 @@
         <figure class="reveal"><img src="frog-night.jpg" alt="夜晚奶蛙"><figcaption><b>深夜型</b><button class="like">♡ <span>45</span></button></figcaption></figure>
         <figure class="reveal"><img src="frog-salmon.jpg" alt="三文鱼奶蛙"><figcaption><b>三文鱼型</b><button class="like">♡ <span>101</span></button></figcaption></figure>
       </div>
+      <div class="community-head reveal"><span>COMMUNITY COLLECTION</span><h3>大家发现的奶龙</h3><p>无需登录，为你的奶龙命名并投稿。提交成功后，所有来到乐园的人都能立即看见。</p></div>
+      <div class="gallery-track community-gallery" id="communityGallery"><div class="community-empty">还没有公共投稿。来发现第一只新形态吧。</div></div>
     </section>
 
     <section id="quiz" class="section dark">
@@ -153,6 +160,19 @@
   <footer><b class="green-title">奶蛙乐园</b><span>一个非官方的互联网二创小站 · 请开心游玩</span><a href="#home">回到顶部 ↑</a></footer>
   <button class="assistant-frog" onclick="location.hash='home'" aria-label="回到顶部">●ᴗ●</button>
   <div class="lightbox" id="lightbox"><button>×</button><img alt="放大的奶蛙图片"></div>
+  <dialog id="uploadDialog" class="community-dialog">
+    <button class="dialog-close" data-close="uploadDialog">×</button>
+    <div class="dialog-copy"><span>NEW DISCOVERY</span><h2>投稿新形态</h2><p>无需登录。请上传奶龙相关图片并给它起一个名字，提交后将立即公开展示。</p></div>
+    <form id="uploadForm">
+      <label class="upload-drop"><input type="file" name="image" accept="image/jpeg,image/png,image/webp" required><span>点击选择奶龙照片<br><small>JPG / PNG / WebP，最大 5MB</small></span><img id="uploadPreview" alt="投稿预览"></label>
+      <input name="name" required maxlength="24" placeholder="给它取一个名字">
+      <input name="description" maxlength="80" placeholder="简单描述一下它（选填）">
+      <button class="btn primary">提交到公共图鉴</button>
+    </form>
+    <p class="form-message" id="uploadMessage"></p>
+  </dialog>
+  <script src="supabase-config.js"></script>
   <script src="script.js"></script>
+  <script src="community.js"></script>
 </body>
 </html>
